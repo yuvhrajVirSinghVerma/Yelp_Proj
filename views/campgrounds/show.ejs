@@ -5,7 +5,7 @@
 <img src="<%= campground.image %>" height="200px" width="200px">
 
 <p><%= campground.description %></p>
-<span><%=campground.created.toDateString()%></span>
+<span><%=campground.created%></span>
 <p>
     <a class="btn btn-success" href="/campgrounds/<%= campground._id %>/comments/new">Add New Comment</a>
 </p>
