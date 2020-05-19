@@ -1,9 +1,9 @@
-
 var express     = require("express"),
     app         = express(),
     mongoose    = require("mongoose"),
      bodyParser  = require("body-parser")
-mongoose.connect("mongodb+srv://shubham:rusty@cluster0-mnrrj.mongodb.net/test?retryWrites=true&w=majority");
+
+mongoose.connect(process.env.DATABASEURL);
 app.use(bodyParser.urlencoded({extended: true}));
 app.set("view engine", "ejs");
 
