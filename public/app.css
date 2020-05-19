@@ -16,3 +16,6 @@ background: linear-gradient(to right, #FFAFBD, #C9FFBF); /* W3C, IE 10+/ Edge, F
 .thumbnail .caption-full {
     padding: 9px;
 }
+h1 {
+    letter-spacing: 0.3rem;
+}
