@@ -19,3 +19,9 @@ background: linear-gradient(to right, #FFAFBD, #C9FFBF); /* W3C, IE 10+/ Edge, F
 h1 {
     letter-spacing: 0.3rem;
 }
+
+p {
+    font-family: 'PT Sans', sans-serif;
+    font-weight:800;
+    letter-spacing: 0.1rem;
+}
