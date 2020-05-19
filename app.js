@@ -6,7 +6,7 @@ var express     = require("express"),
 mongoose.connect(process.env.DATABASEURL);
 app.use(bodyParser.urlencoded({extended: true}));
 app.set("view engine", "ejs");
-
+app.use(express.static(__dirname + '/public'));
 // SCHEMA SETUP
 var campgroundSchema = new mongoose.Schema({
    name: String,
