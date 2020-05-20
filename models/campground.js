@@ -2,7 +2,10 @@ var mongoose = require("mongoose");
 
 var campgroundSchema = new mongoose.Schema({
    name: String,
-   image: String,
+   image:{
+     type:String,
+       required:true
+   },
    description: String,
 created: {type: Date, default: Date.now()},
    comments: [
