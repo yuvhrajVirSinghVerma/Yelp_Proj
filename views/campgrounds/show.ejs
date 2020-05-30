@@ -1,5 +1,5 @@
 <%- include("../partials/header") %>
-<div class="container" style="border:3px double black;">
+<div class="container" style="border:3px double black; padding-bottom:10px;">
 <h1 style="font-family:'DM Mono', monospace;"><%=campground.name%></h1>
 
 <img src="<%= campground.image %>" height="200px" width="200px">
@@ -16,9 +16,9 @@
     </p>
 <% }) %>
                      
-                        <a class="btn btn-xs btn-warning" href="/campgrounds/<%= campground._id %>/edit">Edit</a>
+                        <a class="btn btn-lg btn-warning" href="/campgrounds/<%= campground._id %>/edit">Edit</a>
                         <form id="delete-form" action="/campgrounds/<%= campground._id %>?_method=DELETE" method="POST">
-                            <button class="btn btn-xs btn-danger">Delete</button>
+                            <button class="btn btn-lg btn-danger">Delete</button>
                         </form>
                    
     </div>
