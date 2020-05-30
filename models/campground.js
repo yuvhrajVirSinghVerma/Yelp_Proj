@@ -2,12 +2,16 @@ var mongoose = require("mongoose");
 
 var campgroundSchema = new mongoose.Schema({
    name: String,
-   image:{
-     type:String,
-       required:true
-   },
-   description: String,
+   image: String,
 created: {type: Date, default: Date.now()},
+   description: String,
+   author: {
+      id: {
+         type: mongoose.Schema.Types.ObjectId,
+         ref: "User"
+      },
+      username: String
+   },
    comments: [
       {
          type: mongoose.Schema.Types.ObjectId,
@@ -15,5 +19,6 @@ created: {type: Date, default: Date.now()},
       }
    ]
 });
+
 
 module.exports = mongoose.model("Campground", campgroundSchema);

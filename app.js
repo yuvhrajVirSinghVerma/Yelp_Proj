@@ -20,9 +20,7 @@ app.set("view engine", "ejs");
 app.use(express.static("public"));
 app.use(methodOverride("_method"))
 
-app.get("/",function(req,res){
-    res.render("campgrounds/home");
-})
+
 // PASSPORT CONFIGURATION
 app.use(require("express-session")({
     secret: "Once again Rusty wins cutest dog!",
