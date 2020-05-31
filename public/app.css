@@ -1,16 +1,21 @@
 body{
-background: #4CA1AF;  /* fallback for old browsers */
-background: -webkit-linear-gradient(to right, #C4E0E5, #4CA1AF);  /* Chrome 10-25, Safari 5.1-6 */
-background: linear-gradient(to right, #C4E0E5, #4CA1AF); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-
+background: #808080;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #3fada8, #808080);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #3fada8, #808080); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+z-index:1;
 }
 
+
+nav {
+    z-index: 1;
+}
 .thumbnail img {
     width: 100%;
 }
 
 .thumbnail {
     padding: 0;
+    
 }
 
 .thumbnail .caption-full {
@@ -39,3 +44,5 @@ span {
  
     display: inline;
 }
+
+
