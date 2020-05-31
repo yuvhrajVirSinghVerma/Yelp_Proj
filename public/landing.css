@@ -82,3 +82,9 @@ body {
 nav {
     z-index: 1;
 }
+
+h1 {
+  text-shadow: 0 0 3px #FF0000, 0 0 5px #0000FF;
+    text-align: center;
+}
+
